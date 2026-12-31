@@ -2,7 +2,7 @@
 "name": "lavyo-backend",
 "version": "1.0.0",
 "main": "index.js",
-"type": "module",
+const express = require('express');
 "scripts": {
 "start": "node index.js"
 },
